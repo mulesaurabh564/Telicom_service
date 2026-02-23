@@ -1,0 +1,391 @@
+/* About Page Styles */
+
+.about {
+  min-height: calc(100vh - 200px);
+}
+
+/* Hero Section */
+.about-hero {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.about-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  word-break: break-word;
+}
+
+.about-hero p {
+  font-size: 1.2rem;
+}
+
+/* Company Info */
+.company-info {
+  padding: 3rem 20px;
+  background: #f8f9fa;
+}
+
+.company-info h2 {
+  font-size: 2.5rem;
+  color: #2d3436;
+  margin-bottom: 1.5rem;
+  word-break: break-word;
+}
+
+.company-info p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #555;
+}
+
+/* Mission & Vision Section */
+.mission-vision-section {
+  padding: 3rem 20px;
+}
+
+.mission-vision-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.mission-item,
+.vision-item {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.mission-vision-image {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.mission-content,
+.vision-content {
+  flex: 1;
+}
+
+.mission-content h3,
+.vision-content h3 {
+  font-size: 2rem;
+  color: #667eea;
+  margin-bottom: 1rem;
+  word-break: break-word;
+}
+
+.mission-content p,
+.vision-content p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+.mission-points,
+.vision-points {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.mission-points li,
+.vision-points li {
+  padding: 0.5rem 0;
+  color: #2d3436;
+  font-weight: 500;
+}
+
+/* Team Section */
+.team {
+  padding: 3rem 20px;
+  background: #f8f9fa;
+}
+
+.team h2 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #2d3436;
+  word-break: break-word;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.team-member {
+  background: white;
+  padding: 2rem;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.team-member:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  transform: translateY(-5px);
+}
+
+.member-avatar {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 50%;
+  margin: 0 auto 1rem;
+}
+
+.team-member h4 {
+  color: #2d3436;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.team-member p {
+  color: #667eea;
+  font-weight: 500;
+}
+
+/* Experience Section */
+.experience {
+  padding: 3rem 20px;
+}
+
+.experience h2 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #2d3436;
+  word-break: break-word;
+}
+
+.experience-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.experience-item {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 2rem;
+  text-align: center;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.experience-item:hover {
+  transform: scale(1.05);
+}
+
+.experience-item h3 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.experience-item p {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+  .about-hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .company-info h2,
+  .team h2,
+  .experience h2 {
+    font-size: 2rem;
+  }
+
+  .mission-vision-image {
+    height: 350px;
+  }
+
+  .mission-content h3,
+  .vision-content h3 {
+    font-size: 1.6rem;
+  }
+}
+
+/* Tablet to Mobile */
+@media (max-width: 768px) {
+  .about-hero {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .about-hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .company-info,
+  .mission-vision-section,
+  .team,
+  .experience {
+    padding: 2rem 15px;
+  }
+
+  .company-info h2,
+  .team h2,
+  .experience h2 {
+    font-size: 1.6rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .mission-vision-container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .mission-vision-image {
+    height: 300px;
+  }
+
+  .mission-content h3,
+  .vision-content h3 {
+    font-size: 1.4rem;
+  }
+
+  .team-grid,
+  .experience-items {
+    gap: 1.5rem;
+  }
+
+  .team-member {
+    padding: 1.5rem;
+  }
+
+  .member-avatar {
+    width: 70px;
+    height: 70px;
+  }
+
+  .experience-item {
+    padding: 1.5rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .about-hero {
+    padding: 2rem 1rem;
+  }
+
+  .about-hero h1 {
+    font-size: 1.5rem;
+  }
+
+  .about-hero p {
+    font-size: 1rem;
+  }
+
+  .company-info,
+  .mission-vision-section,
+  .team,
+  .experience {
+    padding: 1.5rem 12px;
+  }
+
+  .company-info h2,
+  .team h2,
+  .experience h2 {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+  }
+
+  .company-info p {
+    font-size: 0.95rem;
+  }
+
+  .mission-vision-container {
+    gap: 1.5rem;
+  }
+
+  .mission-vision-image {
+    height: 250px;
+  }
+
+  .mission-content h3,
+  .vision-content h3 {
+    font-size: 1.2rem;
+  }
+
+  .mission-content p,
+  .vision-content p {
+    font-size: 0.9rem;
+  }
+
+  .team-grid,
+  .experience-items {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .team-member {
+    padding: 1rem;
+  }
+
+  .team-member h4 {
+    font-size: 1rem;
+  }
+
+  .member-avatar {
+    width: 60px;
+    height: 60px;
+  }
+
+  .experience-item {
+    padding: 1rem;
+  }
+
+  .experience-item h3 {
+    font-size: 1.5rem;
+  }
+
+  .experience-item p {
+    font-size: 0.9rem;
+  }
+}
+
+/* Extra Small */
+@media (max-width: 320px) {
+  .about-hero h1 {
+    font-size: 1.3rem;
+  }
+
+  .company-info h2,
+  .team h2,
+  .experience h2 {
+    font-size: 1.2rem;
+  }
+
+  .mission-vision-image {
+    height: 200px;
+  }
+
+  .mission-content h3,
+  .vision-content h3 {
+    font-size: 1.1rem;
+  }
+
+  .experience-item h3 {
+    font-size: 1.3rem;
+  }
+}
